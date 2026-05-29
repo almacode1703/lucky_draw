@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Lucky Draw</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <form action="" id="luckyDrawForm">
+        <h1 class="formHeading">Lucky Draw</h1>
+        <!--Name Field-->
+        <div>
+            <label for="name" id="name">Enter your name</label> <br>
+            <input type="text" name="uname" id="u_name" placeholder="e.g. John"><br>
+            <span class="error_msg" id="error_name"></span>
+        </div> <br>
+
+        <!--Number Guess-->
+        <div>
+            <label for="guess" id="guess">Enter your guess</label><br>
+            <input type="number" name="uguess" id="u_guess" min="1" max="5">
+            <span class="error_msg" id="error_guess"></span>
+        </div> <br>
+
+        <!--Submit Button-->
+        <div>
+            <input type="submit" value="Try My Luck" onclick="validateForm(event)" class="submitBtn">
+        </div>
+        <p id="c_guess"></p>
+        <h4 id="result"></h4>
+    </form>
+
+     
+
+    <script src="script.js"></script>
+</body>
+</html>
